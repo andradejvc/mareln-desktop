@@ -1,36 +1,123 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌊 Maré LN — Plataforma de Eventos do Litoral Norte
 
-## Getting Started
+Plataforma web desenvolvida para facilitar a descoberta, divulgação e exploração de eventos no Litoral Norte de São Paulo.
 
-First, run the development server:
+O projeto reúne funcionalidades para explorar eventos, visualizar localizações no mapa, gerenciar favoritos e administrar conteúdos.
+
+## 🚀 Funcionalidades
+
+- Exploração de eventos por categorias e cidades.
+- Visualização de detalhes dos eventos.
+- Mapa interativo com localização dos eventos.
+- Cadastro e autenticação de usuários.
+- Recuperação e redefinição de senha.
+- Gerenciamento de perfil.
+- Sistema de favoritos.
+- Divulgação e gerenciamento de eventos.
+- Área administrativa para moderação de eventos.
+- Integração com API para consulta e gerenciamento de dados.
+- Renovação de tokens de autenticação.
+- Upload de imagens dos eventos.
+
+## 🛠️ Tecnologias utilizadas
+
+| Tecnologia | Aplicação |
+|---|---|
+| Next.js | Estrutura da aplicação web |
+| React | Construção das interfaces |
+| TypeScript | Tipagem estática |
+| Tailwind CSS | Estilização |
+| Leaflet | Mapas interativos |
+| Lucide React | Ícones |
+| JavaScript | Lógica da aplicação |
+| API REST | Comunicação com o servidor |
+
+## 📁 Organização do projeto
+
+```text
+mareln-desktop/
+├── public/
+│   └── image/
+├── src/
+│   ├── app/
+│   │   ├── admin/
+│   │   ├── dashboard/
+│   │   ├── eventos/
+│   │   ├── explorar/
+│   │   ├── favoritos/
+│   │   ├── mapa/
+│   │   ├── perfil/
+│   │   └── ...
+│   ├── components/
+│   │   ├── admin/
+│   │   ├── auth/
+│   │   ├── eventos/
+│   │   ├── mapa/
+│   │   └── ...
+│   ├── data/
+│   └── lib/
+├── package.json
+└── README.md
+```
+
+## ⚙️ Como executar
+
+### Pré-requisitos
+
+- Node.js
+- npm
+- API do projeto em execução
+
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/andradejvc/mareln-desktop.git
+```
+
+### 2. Acesse a pasta
+
+```bash
+cd mareln-desktop
+```
+
+### 3. Instale as dependências
+
+```bash
+npm install
+```
+
+### 4. Configure a API
+
+Crie um arquivo `.env.local` na raiz do projeto e configure o endereço da API:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:PORTA_DA_API
+```
+
+Substitua pela porta e pelo endereço corretos do servidor utilizado.
+
+### 5. Inicie a aplicação
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📱 Versão Mobile
 
-## Learn More
+O projeto também possui uma versão desenvolvida com React Native e Expo.
 
-To learn more about Next.js, take a look at the following resources:
+[Maré LN Mobile](https://github.com/andradejvc/mareln-mobile)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 👨‍💻 Desenvolvedor
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+João Victor Camargo Andrade
 
-## Deploy on Vercel
+[GitHub](https://github.com/andradejvc)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projeto desenvolvido para fins de aprendizado e aprimoramento de habilidades em desenvolvimento de software.
